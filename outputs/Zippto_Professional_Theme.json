@@ -1,0 +1,53 @@
+{
+  "name": "Zippto Professional",
+  "dataColors": [
+    "#00A99D",
+    "#4778C7",
+    "#E9A23B",
+    "#E76F51",
+    "#8064A2",
+    "#2D8C8C"
+  ],
+  "background": "#F3F5F7",
+  "foreground": "#14243A",
+  "tableAccent": "#00A99D",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "color": { "solid": { "color": "#14243A" } },
+            "fontSize": 12,
+            "fontFamily": "Segoe UI"
+          }
+        ],
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#14243A" } }
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#14243A" } }
+          }
+        ],
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}
